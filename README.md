@@ -43,9 +43,9 @@ If any required library is missing when you run the script, it will print instal
 ## Installation
 
 ```bash
-git clone https://github.com/youruser/BunnyBrute.git
+git clone https://github.com/ExtonHoward/BunnyBrute.py
 cd BunnyBrute
-pip install pika
+sudo apt install python3-pika
 ```
 
 ---
